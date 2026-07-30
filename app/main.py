@@ -7,10 +7,10 @@ app = FastAPI()
 
 
 @app.get("/")
-def hello():
+def greet():
     return {
         "status": True,
-        "message": "Hello from FastAPI app!",
+        "message": "Greetings from FastAPI app!",
         "data": None
     }
 
